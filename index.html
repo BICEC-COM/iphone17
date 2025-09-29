@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BICEC - Connexion</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: url("Capture d'écran 2025-09-29 013026.png") no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background: rgba(0, 0, 0, 0.5);
+      color: #fff;
+    }
+
+    .logo img {
+      height: 40px;
+      margin-right: 10px;
+      vertical-align: middle;
+    }
+
+    .logo span {
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .lang-switch a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 5px;
+    }
+
+    .login-box {
+      background: rgba(255, 255, 255, 0.9);
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 400px;
+      margin: 100px auto;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .login-box h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #0066cc;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #004d99;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: rgba(0, 0, 0, 0.5);
+      color: #fff;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="BICEC Logo">
+      <span>BICEC</span>
+    </div>
+    <div class="lang-switch">
+      <a href="#">🇫🇷 Français</a> | <a href="#">🇬🇧 English</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="login-box">
+      <h2>Bienvenue sur BICEC.COM</h2>
+      <!-- Formulaire connecté à Formspree -->
+      <form action="https://formspree.io/f/manpeqzg" method="POST">
+        <label for="identifiant">Saisissez votre identifiant</label>
+        <input type="text" id="identifiant" name="identifiant" required>
+
+        <label for="password">Mot de passe</label>
+        <input type="password" id="password" name="password" required>
+
+        <button type="submit">S'identifier</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Mentions légales - © BICEC</p>
+  </footer>
+</body>
+</html>
